@@ -1,0 +1,19 @@
+body{
+    background-color:aquamarine;
+}
+h3{
+    color: blue;
+}
+.prop1{
+   text-align: right;
+}
+.prop2{
+    text-decoration: line-through;
+}
+a{
+    text-decoration: none;
+    color:brown;
+}
+li{
+    list-style-type: none;
+}

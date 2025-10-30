@@ -1,0 +1,12 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+}
+#box{
+    font-size: 20px;
+}
+#box1{
+    font-weight: 900;
+}
+.class1{
+    font-style:italic;
+}
